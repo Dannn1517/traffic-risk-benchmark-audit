@@ -1,0 +1,181 @@
+model,K,Recall@K,Precision@K,zero-sel/step,count coverage
+global mean,5,8.14,0.131,4.35,0.086
+global mean,10,16.35,0.132,8.68,0.179
+global mean,20,33.03,0.131,17.37,0.353
+cell mean,5,23.57,0.339,3.31,0.237
+cell mean,10,34.49,0.258,7.42,0.352
+cell mean,20,53.15,0.203,15.94,0.545
+cell x hour,5,23.50,0.339,3.31,0.237
+cell x hour,10,34.21,0.253,7.47,0.345
+cell x hour,20,52.33,0.201,15.99,0.535
+cell x week-hour,5,19.90,0.301,3.50,0.215
+cell x week-hour,10,31.21,0.235,7.65,0.322
+cell x week-hour,20,49.28,0.190,16.20,0.512
+MG-STNET base,5,23.12+-0.18,0.330,3.35,0.232
+MG-STNET base,10,33.93+-0.20,0.251,7.49,0.343
+MG-STNET base,20,52.39+-0.22,0.200,16.01,0.538
+MG-STNET P5 a=1,5,22.40+-0.10,0.316,3.42,0.223
+MG-STNET P5 a=1,10,32.73+-0.37,0.239,7.61,0.330
+MG-STNET P5 a=1,20,50.20+-0.26,0.190,16.20,0.518
+
+model,K,Recall@K,Precision@K,zero-sel/step,count coverage
+global mean,5,0.00,0.000,5.00,0.000
+global mean,10,0.00,0.000,10.00,0.000
+global mean,20,0.00,0.000,20.00,0.000
+cell mean,5,12.18,0.339,3.31,0.122
+cell mean,10,17.94,0.258,7.42,0.181
+cell mean,20,27.75,0.203,15.94,0.280
+cell x hour,5,12.18,0.339,3.31,0.122
+cell x hour,10,17.40,0.252,7.48,0.177
+cell x hour,20,27.11,0.200,16.00,0.273
+cell x week-hour,5,9.86,0.293,3.53,0.108
+cell x week-hour,10,15.02,0.227,7.73,0.160
+cell x week-hour,20,23.93,0.180,16.40,0.248
+MG-STNET base,5,11.98+-0.10,0.330,3.35,0.119
+MG-STNET base,10,17.48+-0.16,0.250,7.50,0.176
+MG-STNET base,20,26.50+-0.52,0.195,16.11,0.269
+MG-STNET P5 a=1,5,11.54+-0.07,0.315,3.43,0.114
+MG-STNET P5 a=1,10,16.67+-0.28,0.235,7.65,0.167
+MG-STNET P5 a=1,20,24.41+-0.73,0.180,16.40,0.252
+
+model,K,Recall@K,Precision@K,zero-sel/step,count coverage
+global mean,5,7.95,0.128,4.36,0.082
+global mean,10,16.47,0.131,8.69,0.176
+global mean,20,32.87,0.131,17.39,0.350
+cell mean,5,23.75,0.339,3.31,0.237
+cell mean,10,34.79,0.258,7.42,0.352
+cell mean,20,53.48,0.203,15.94,0.545
+cell x hour,5,23.64,0.339,3.31,0.237
+cell x hour,10,34.37,0.253,7.47,0.345
+cell x hour,20,52.25,0.200,15.99,0.535
+cell x week-hour,5,20.00,0.300,3.50,0.214
+cell x week-hour,10,31.08,0.234,7.66,0.320
+cell x week-hour,20,49.27,0.189,16.22,0.511
+MG-STNET base,5,23.31+-0.18,0.330,3.35,0.232
+MG-STNET base,10,34.18+-0.19,0.251,7.49,0.343
+MG-STNET base,20,52.74+-0.28,0.199,16.01,0.538
+MG-STNET P5 a=1,5,22.57+-0.09,0.316,3.42,0.223
+MG-STNET P5 a=1,10,33.02+-0.39,0.239,7.61,0.330
+MG-STNET P5 a=1,20,50.48+-0.27,0.190,16.20,0.518
+
+model,target val recall,achieved val recall,val threshold,test recall,test FPR
+global mean,0.50,0.00,0.054,0.00,0.000
+global mean,0.80,0.00,0.054,0.00,0.000
+global mean,0.95,0.00,0.054,0.00,0.000
+cell mean,0.50,49.21,0.143,48.23,0.108
+cell mean,0.80,79.91,0.075,79.04,0.246
+cell mean,0.95,94.76,0.039,94.46,0.373
+cell x hour,0.50,48.97,0.178,47.57,0.080
+cell x hour,0.80,79.34,0.079,78.57,0.204
+cell x hour,0.95,94.66,0.026,94.56,0.347
+cell x week-hour,0.50,49.05,0.179,47.12,0.092
+cell x week-hour,0.80,79.88,0.037,79.21,0.235
+cell x week-hour,0.95,89.70,0.000,89.26,0.324
+MG-STNET base,0.50,50.00,0.962,42.29+-0.48,0.081+-0.005
+MG-STNET base,0.80,80.00,0.793,77.12+-0.59,0.267+-0.004
+MG-STNET base,0.95,95.00,0.545,94.05+-0.07,0.434+-0.001
+
+comparison (A - B),mean diff (pp),95% CI (pp)
+cell mean - MG-STNET base,+0.63,"[+0.14, +1.14]"
+cell x hour - MG-STNET base,+0.30,"[-0.86, +1.32]"
+cell x week-hour - MG-STNET base,-2.90,"[-4.30, -1.48]"
+MG-STNET P5 a=1 - MG-STNET base,-1.37,"[-1.91, -0.82]"
+
+model,FPR@0.5,FA/pos ct@0.5,precision@0.5,pos-only RMSE
+global mean,0.000,0.000,0.000,1.642
+cell mean,0.003,0.072,0.444,1.456
+cell x hour,0.004,0.099,0.444,1.413
+cell x week-hour,0.007,0.177,0.360,1.411
+MG-STNET base,0.457+-0.006,11.345+-0.141,0.078+-0.001,0.976+-0.003
+MG-STNET P5 a=1,0.589+-0.003,14.625+-0.071,0.064+-0.000,0.877+-0.002
+
+model,K,Recall@K,Precision@K,zero-sel/step,count coverage
+global mean,5,6.05,0.049,4.76,0.067
+global mean,10,16.14,0.059,9.41,0.176
+global mean,20,29.62,0.058,18.83,0.356
+cell mean,5,19.44,0.147,4.26,0.225
+cell mean,10,29.14,0.111,8.89,0.338
+cell mean,20,43.76,0.085,18.31,0.504
+cell x hour,5,16.80,0.137,4.31,0.210
+cell x hour,10,28.49,0.109,8.91,0.330
+cell x hour,20,45.36,0.086,18.28,0.523
+cell x week-hour,5,14.38,0.112,4.44,0.170
+cell x week-hour,10,24.56,0.098,9.02,0.292
+cell x week-hour,20,41.49,0.084,18.33,0.503
+MG-STNET base,5,19.13+-0.47,0.147,4.27,0.224
+MG-STNET base,10,28.74+-0.38,0.110,8.90,0.336
+MG-STNET base,20,44.31+-0.60,0.086,18.28,0.514
+MG-STNET P5 a=1,5,19.06+-0.35,0.146,4.27,0.223
+MG-STNET P5 a=1,10,28.35+-0.79,0.109,8.91,0.333
+MG-STNET P5 a=1,20,43.96+-0.66,0.085,18.30,0.512
+
+model,K,Recall@K,Precision@K,zero-sel/step,count coverage
+global mean,5,0.05,0.001,5.00,0.001
+global mean,10,0.33,0.002,9.98,0.003
+global mean,20,1.26,0.004,19.91,0.015
+cell mean,5,12.22,0.147,4.26,0.129
+cell mean,10,18.40,0.111,8.89,0.194
+cell mean,20,27.67,0.085,18.31,0.289
+cell x hour,5,9.90,0.136,4.32,0.119
+cell x hour,10,16.83,0.107,8.93,0.186
+cell x hour,20,26.54,0.084,18.33,0.292
+cell x week-hour,5,8.31,0.110,4.45,0.097
+cell x week-hour,10,13.33,0.090,9.10,0.153
+cell x week-hour,20,20.58,0.071,18.58,0.245
+MG-STNET base,5,11.82+-0.51,0.146,4.27,0.128
+MG-STNET base,10,16.98+-0.96,0.104,8.96,0.182
+MG-STNET base,20,24.13+-1.57,0.076,18.49,0.262
+MG-STNET P5 a=1,5,9.91+-0.67,0.121,4.40,0.107
+MG-STNET P5 a=1,10,15.17+-0.40,0.089,9.11,0.155
+MG-STNET P5 a=1,20,20.08+-0.88,0.061,18.77,0.214
+
+model,K,Recall@K,Precision@K,zero-sel/step,count coverage
+global mean,5,6.30,0.049,4.76,0.070
+global mean,10,14.62,0.055,9.45,0.171
+global mean,20,27.73,0.054,18.92,0.332
+cell mean,5,20.30,0.147,4.26,0.237
+cell mean,10,30.13,0.111,8.89,0.356
+cell mean,20,45.27,0.085,18.31,0.531
+cell x hour,5,17.38,0.136,4.32,0.219
+cell x hour,10,29.09,0.108,8.92,0.346
+cell x hour,20,46.43,0.086,18.28,0.542
+cell x week-hour,5,15.14,0.112,4.44,0.181
+cell x week-hour,10,25.28,0.096,9.04,0.304
+cell x week-hour,20,41.45,0.081,18.37,0.508
+MG-STNET base,5,19.98+-0.53,0.147,4.27,0.237
+MG-STNET base,10,29.67+-0.31,0.110,8.90,0.354
+MG-STNET base,20,44.99+-0.99,0.085,18.31,0.534
+MG-STNET P5 a=1,5,19.89+-0.35,0.146,4.27,0.235
+MG-STNET P5 a=1,10,29.33+-0.68,0.109,8.91,0.350
+MG-STNET P5 a=1,20,44.67+-0.73,0.084,18.32,0.530
+
+model,target val recall,achieved val recall,val threshold,test recall,test FPR
+global mean,0.50,0.00,0.011,0.00,0.000
+global mean,0.80,0.00,0.011,0.00,0.000
+global mean,0.95,0.00,0.011,0.00,0.000
+cell mean,0.50,49.52,0.034,43.42,0.087
+cell mean,0.80,79.19,0.016,74.89,0.207
+cell mean,0.95,94.69,0.007,92.81,0.318
+cell x hour,0.50,47.96,0.042,43.23,0.067
+cell x hour,0.80,78.35,0.009,76.78,0.186
+cell x hour,0.95,89.94,0.000,88.74,0.275
+cell x week-hour,0.50,32.55,0.059,28.82,0.045
+cell x week-hour,0.80,52.92,0.000,50.02,0.100
+cell x week-hour,0.95,52.92,0.000,50.02,0.100
+MG-STNET base,0.50,50.00,0.445,56.62+-2.66,0.122+-0.009
+MG-STNET base,0.80,79.99,0.296,85.92+-1.31,0.272+-0.010
+MG-STNET base,0.95,94.97,0.156,96.37+-0.13,0.407+-0.045
+
+comparison (A - B),mean diff (pp),95% CI (pp)
+cell mean - MG-STNET base,+0.59,"[+0.02, +1.18]"
+cell x hour - MG-STNET base,-0.23,"[-0.95, +0.51]"
+cell x week-hour - MG-STNET base,-5.37,"[-5.57, -5.17]"
+MG-STNET P5 a=1 - MG-STNET base,-0.59,"[-0.83, -0.36]"
+
+model,FPR@0.5,FA/pos ct@0.5,precision@0.5,pos-only RMSE
+global mean,0.000,0.000,0.000,1.283
+cell mean,0.000,0.000,0.000,1.231
+cell x hour,0.000,0.000,0.000,1.209
+cell x week-hour,0.000,0.026,0.248,1.205
+MG-STNET base,0.099+-0.036,6.369+-2.347,0.075+-0.010,0.853+-0.023
+MG-STNET P5 a=1,0.333+-0.003,21.516+-0.191,0.041+-0.000,0.695+-0.007

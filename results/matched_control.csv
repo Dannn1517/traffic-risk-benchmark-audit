@@ -1,0 +1,91 @@
+population,cells,cell share
+"masked, y>0 (evaluation population)","35,133",1.9%
+"masked, y=0 (never scored)","194,067",10.6%
+unmasked (zero loss weight),"1,604,400",87.5%
+
+scaler family,realized positive levels (count),masked-positive mass share,masked-zero mass share
+"z-score (MG-STNET, C-ViT)","0.5: 35,133",64.4%,35.6%
+"min-max (GSNet, TWCCnet)","0.2: 24,009; 0.25: 7,838; 0.5: 3,286",46.4%,53.6%
+
+population,cells,cell share
+"masked, y>0 (evaluation population)","6,875",0.6%
+"masked, y=0 (never scored)","134,475",11.9%
+unmasked (zero loss weight),"989,450",87.5%
+
+scaler family,realized positive levels (count),masked-positive mass share,masked-zero mass share
+"z-score (MG-STNET, C-ViT)","0.5: 6,875",33.8%,66.2%
+"min-max (GSNet, TWCCnet)","0.2: 6,180; 0.25: 558; 0.5: 137",17.7%,82.3%
+
+city,n,masked-positive share,masked-zero share,per-seed positive share
+nyc,5,71.15%±0.41,28.85%±0.41,"71.00, 71.38, 70.96, 71.81, 70.62"
+chicago,5,71.80%±3.66,28.20%±3.66,"72.75, 71.50, 77.76, 66.42, 70.55"
+
+city,method,seed,RMSE,Recall%,MAP,slope,all-MAE,zero-pred,alarm>0.5
+nyc,base,2019,7.0764,33.96,0.1850,0.0264,0.4554,0.4522,0.481
+nyc,base,100,7.0985,34.04,0.1881,0.0260,0.4626,0.4596,0.479
+nyc,base,500,7.0763,34.10,0.1907,0.0258,0.4610,0.4583,0.477
+nyc,repository-native P5 (a=1; flat 1.5 on z-score),2019,6.3380,32.58,0.1814,0.0221,0.6504,0.6572,0.608
+nyc,repository-native P5 (a=1; flat 1.5 on z-score),100,6.3849,31.92,0.1728,0.0219,0.6471,0.6538,0.604
+nyc,repository-native P5 (a=1; flat 1.5 on z-score),500,6.3537,31.94,0.1774,0.0205,0.6540,0.6607,0.607
+nyc,"magnitude shape (log1p, clamped)",2019,6.5665,33.11,0.1838,0.0285,0.5610,0.5640,0.556
+nyc,"magnitude shape (log1p, clamped)",100,6.5953,32.45,0.1770,0.0279,0.5637,0.5666,0.535
+nyc,"magnitude shape (log1p, clamped)",500,6.5758,32.94,0.1855,0.0271,0.5637,0.5667,0.541
+nyc,exact matched constant,2019,6.7015,33.16,0.1806,0.0252,0.5310,0.5328,0.526
+nyc,exact matched constant,100,6.7312,33.64,0.1830,0.0254,0.5351,0.5370,0.527
+nyc,exact matched constant,500,6.7413,33.70,0.1875,0.0237,0.5435,0.5461,0.601
+chicago,base,2019,9.2972,21.88,0.0914,0.0355,0.1935,0.1868,0.096
+chicago,base,100,9.2163,21.65,0.0849,0.0370,0.1929,0.1862,0.096
+chicago,base,500,9.7009,21.88,0.0923,0.0230,0.2195,0.2127,0.070
+chicago,repository-native P5 (a=1; flat 1.5 on z-score),2019,7.4203,21.29,0.0786,0.0331,0.3459,0.3456,0.345
+chicago,repository-native P5 (a=1; flat 1.5 on z-score),100,7.5159,21.35,0.0806,0.0311,0.3399,0.3393,0.342
+chicago,repository-native P5 (a=1; flat 1.5 on z-score),500,7.5998,21.59,0.0855,0.0225,0.3564,0.3560,0.346
+chicago,"magnitude shape (log1p, clamped)",2019,8.3691,21.59,0.0870,0.0342,0.2590,0.2552,0.206
+chicago,"magnitude shape (log1p, clamped)",100,8.2132,21.59,0.0833,0.0383,0.2612,0.2577,0.230
+chicago,"magnitude shape (log1p, clamped)",500,8.4720,21.71,0.0985,0.0275,0.2667,0.2628,0.200
+chicago,exact matched constant,2019,8.4169,21.29,0.0849,0.0358,0.2640,0.2600,0.201
+chicago,exact matched constant,100,8.5678,21.65,0.0813,0.0359,0.2381,0.2335,0.182
+chicago,exact matched constant,500,8.7347,21.65,0.0887,0.0270,0.2587,0.2543,0.183
+
+city,method,n,RMSE,Recall%,MAP,slope,all-MAE
+chicago,base,3,9.4048±0.2120,21.80±0.11 / 0.0895±0.0033,0.0318±0.0063,0.2020±0.0124
+chicago,exact matched constant,3,8.5731±0.1298,21.53±0.17 / 0.0850±0.0030,0.0329±0.0042,0.2536±0.0112
+chicago,"magnitude shape (log1p, clamped)",3,8.3514±0.1064,21.63±0.06 / 0.0896±0.0065,0.0334±0.0044,0.2623±0.0032
+chicago,repository-native P5 (a=1; flat 1.5 on z-score),3,7.5120±0.0733,21.41±0.13 / 0.0816±0.0029,0.0289±0.0046,0.3474±0.0068
+nyc,base,3,7.0837±0.0104,34.03±0.06 / 0.1879±0.0023,0.0261±0.0002,0.4597±0.0031
+nyc,exact matched constant,3,6.7247±0.0169,33.50±0.24 / 0.1837±0.0028,0.0248±0.0007,0.5365±0.0052
+nyc,"magnitude shape (log1p, clamped)",3,6.5792±0.0120,32.84±0.28 / 0.1821±0.0037,0.0278±0.0006,0.5628±0.0013
+nyc,repository-native P5 (a=1; flat 1.5 on z-score),3,6.3589±0.0195,32.15±0.30 / 0.1772±0.0035,0.0215±0.0007,0.6505±0.0028
+
+city,seed,dRMSE,dRecall%,dMAP,dMAE
+nyc,100,-0.1359,-1.18,-0.0060,+0.0287
+nyc,500,-0.1655,-0.76,-0.0020,+0.0201
+nyc,2019,-0.1349,-0.05,+0.0031,+0.0300
+chicago,100,-0.3545,-0.06,+0.0020,+0.0232
+chicago,500,-0.2628,+0.06,+0.0098,+0.0080
+chicago,2019,-0.0478,+0.30,+0.0020,-0.0050
+
+city,method,budget,precision,recall (of all accidents)
+nyc,base,5,0.329,0.106
+nyc,base,10,0.249,0.161
+nyc,base,20,0.196,0.254
+nyc,repo-native P5 (a=1),5,0.319,0.103
+nyc,repo-native P5 (a=1),10,0.240,0.155
+nyc,repo-native P5 (a=1),20,0.186,0.240
+nyc,magnitude,5,0.322,0.104
+nyc,magnitude,10,0.244,0.158
+nyc,magnitude,20,0.193,0.249
+nyc,matched const,5,0.326,0.105
+nyc,matched const,10,0.245,0.158
+nyc,matched const,20,0.192,0.248
+chicago,base,5,0.148,0.121
+chicago,base,10,0.105,0.172
+chicago,base,20,0.076,0.251
+chicago,repo-native P5 (a=1),5,0.110,0.090
+chicago,repo-native P5 (a=1),10,0.089,0.145
+chicago,repo-native P5 (a=1),20,0.058,0.191
+chicago,magnitude,5,0.144,0.118
+chicago,magnitude,10,0.100,0.164
+chicago,magnitude,20,0.071,0.231
+chicago,matched const,5,0.145,0.119
+chicago,matched const,10,0.096,0.158
+chicago,matched const,20,0.064,0.209

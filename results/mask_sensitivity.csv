@@ -1,0 +1,147 @@
+city,variant,seed,mask,RMSE,Recall%,MAP
+nyc,base,2019,official,7.0764,33.96,0.1850
+nyc,base,100,official,7.0985,34.04,0.1881
+nyc,base,500,official,7.0763,34.10,0.1907
+nyc,base,1000,official,7.1216,34.25,0.1904
+nyc,base,1500,official,7.0605,33.89,0.1874
+nyc,repo-native P5 a=1,2019,official,6.3380,32.58,0.1814
+nyc,repo-native P5 a=1,100,official,6.3849,31.92,0.1728
+nyc,repo-native P5 a=1,500,official,6.3537,31.94,0.1774
+nyc,repo-native P5 a=1,1000,official,6.3805,32.05,0.1748
+nyc,repo-native P5 a=1,1500,official,6.3668,32.26,0.1781
+nyc,base,2019,train-only,7.1283,33.98,0.1858
+nyc,base,100,train-only,7.1492,33.99,0.1890
+nyc,base,500,train-only,7.1284,34.16,0.1928
+nyc,base,1000,train-only,7.1733,34.26,0.1925
+nyc,base,1500,train-only,7.1131,33.95,0.1884
+nyc,repo-native P5 a=1,2019,train-only,6.3968,32.53,0.1822
+nyc,repo-native P5 a=1,100,train-only,6.4432,32.02,0.1740
+nyc,repo-native P5 a=1,500,train-only,6.4125,32.01,0.1794
+nyc,repo-native P5 a=1,1000,train-only,6.4380,32.16,0.1758
+nyc,repo-native P5 a=1,1500,train-only,6.4258,32.29,0.1799
+chicago,base,2019,official,9.2972,21.88,0.0914
+chicago,base,100,official,9.2163,21.65,0.0849
+chicago,base,500,official,9.7009,21.88,0.0923
+chicago,base,1000,official,8.9376,22.06,0.0899
+chicago,base,1500,official,9.1857,21.53,0.1011
+chicago,repo-native P5 a=1,2019,official,7.4203,21.29,0.0786
+chicago,repo-native P5 a=1,100,official,7.5159,21.35,0.0806
+chicago,repo-native P5 a=1,500,official,7.5998,21.59,0.0855
+chicago,repo-native P5 a=1,1000,official,7.5853,21.29,0.0770
+chicago,repo-native P5 a=1,1500,official,7.6121,20.99,0.0830
+chicago,base,2019,train-only,8.4716,22.31,0.0940
+chicago,base,100,train-only,8.3707,21.94,0.0851
+chicago,base,500,train-only,8.8685,22.50,0.0943
+chicago,base,1000,train-only,7.9503,22.37,0.0903
+chicago,base,1500,train-only,8.3413,22.31,0.1060
+chicago,repo-native P5 a=1,2019,train-only,6.4060,21.38,0.0777
+chicago,repo-native P5 a=1,100,train-only,6.5163,21.20,0.0797
+chicago,repo-native P5 a=1,500,train-only,6.5859,22.19,0.0870
+chicago,repo-native P5 a=1,1000,train-only,6.4805,21.82,0.0770
+chicago,repo-native P5 a=1,1500,train-only,6.6079,21.20,0.0832
+
+city,variant,mask,RMSE,Recall%,MAP
+nyc,base,official,7.0866±0.0212,34.05±0.12,0.1883±0.0021
+nyc,repo-native P5 a=1,official,6.3648±0.0173,32.15±0.25,0.1769±0.0029
+nyc,base,train-only,7.1385±0.0209,34.07±0.12,0.1897±0.0026
+nyc,repo-native P5 a=1,train-only,6.4233±0.0170,32.20±0.20,0.1783±0.0030
+chicago,base,official,9.2675±0.2478,21.80±0.19,0.0919±0.0052
+chicago,repo-native P5 a=1,official,7.5467±0.0714,21.30±0.19,0.0809±0.0030
+chicago,base,train-only,8.4005±0.2937,22.29±0.19,0.0939±0.0069
+chicago,repo-native P5 a=1,train-only,6.5193±0.0730,21.56±0.39,0.0809±0.0037
+
+city,mask,metric,per-seed deltas,mean,95% CI
+nyc,official,dRMSE,"-0.7384, -0.7136, -0.7226, -0.7410, -0.6937",-0.7219,"[-0.7459, -0.6978]"
+nyc,official,dRecall%,"-1.3787, -2.1230, -2.1596, -2.1962, -1.6349",-1.8985,"[-2.3576, -1.4394]"
+nyc,official,dMAP,"-0.0036, -0.0153, -0.0133, -0.0156, -0.0093",-0.0114,"[-0.0177, -0.0052]"
+nyc,train-only,dRMSE,"-0.7315, -0.7060, -0.7159, -0.7353, -0.6872",-0.7152,"[-0.7395, -0.6909]"
+nyc,train-only,dRecall%,"-1.4422, -1.9677, -2.1511, -2.1022, -1.6622",-1.8651,"[-2.2420, -1.4882]"
+nyc,train-only,dMAP,"-0.0036, -0.0151, -0.0134, -0.0167, -0.0085",-0.0114,"[-0.0181, -0.0048]"
+chicago,official,dRMSE,"-1.8768, -1.7004, -2.1011, -1.3523, -1.5737",-1.7209,"[-2.0758, -1.3659]"
+chicago,official,dRecall%,"-0.5963, -0.2982, -0.2982, -0.7752, -0.5367",-0.5009,"[-0.7552, -0.2466]"
+chicago,official,dMAP,"-0.0128, -0.0043, -0.0068, -0.0129, -0.0181",-0.0110,"[-0.0178, -0.0042]"
+chicago,train-only,dRMSE,"-2.0655, -1.8543, -2.2827, -1.4698, -1.7334",-1.8811,"[-2.2673, -1.4949]"
+chicago,train-only,dRecall%,"-0.9271, -0.7417, -0.3090, -0.5562, -1.1125",-0.7293,"[-1.1183, -0.3403]"
+chicago,train-only,dMAP,"-0.0163, -0.0054, -0.0073, -0.0132, -0.0227",-0.0130,"[-0.0217, -0.0043]"
+
+city,mask,mean relative dRMSE
+nyc,official,-10.19%
+nyc,train-only,-10.02%
+chicago,official,-18.51%
+chicago,train-only,-22.31%
+
+city,seed,variant,trained with,evaluated with,RMSE,Recall%,MAP
+nyc,2019,base,official,official,7.0764,33.96,0.1850
+nyc,2019,base,official,train-only,7.1283,33.98,0.1858
+nyc,2019,p5,official,official,6.3380,32.58,0.1814
+nyc,2019,p5,official,train-only,6.3968,32.53,0.1822
+nyc,2019,base,train-only,official,7.0514,33.76,0.1851
+nyc,2019,base,train-only,train-only,7.1194,34.01,0.1866
+nyc,2019,p5,train-only,official,6.3469,32.33,0.1771
+nyc,2019,p5,train-only,train-only,6.4108,32.35,0.1781
+nyc,100,base,official,official,7.0985,34.04,0.1881
+nyc,100,base,official,train-only,7.1492,33.99,0.1890
+nyc,100,p5,official,official,6.3849,31.92,0.1728
+nyc,100,p5,official,train-only,6.4432,32.02,0.1740
+nyc,100,base,train-only,official,7.1449,34.00,0.1878
+nyc,100,base,train-only,train-only,7.2167,34.23,0.1896
+nyc,100,p5,train-only,official,6.3801,31.61,0.1728
+nyc,100,p5,train-only,train-only,6.4461,31.85,0.1753
+nyc,500,base,official,official,7.0763,34.10,0.1907
+nyc,500,base,official,train-only,7.1284,34.16,0.1928
+nyc,500,p5,official,official,6.3537,31.94,0.1774
+nyc,500,p5,official,train-only,6.4125,32.01,0.1794
+nyc,500,base,train-only,official,7.0710,33.82,0.1895
+nyc,500,base,train-only,train-only,7.1384,34.04,0.1919
+nyc,500,p5,train-only,official,6.3737,32.22,0.1803
+nyc,500,p5,train-only,train-only,6.4385,32.31,0.1827
+chicago,2019,base,official,official,9.2972,21.88,0.0914
+chicago,2019,base,official,train-only,8.4716,22.31,0.0940
+chicago,2019,p5,official,official,7.4203,21.29,0.0786
+chicago,2019,p5,official,train-only,6.4060,21.38,0.0777
+chicago,2019,base,train-only,official,9.4506,21.53,0.0886
+chicago,2019,base,train-only,train-only,8.6575,21.94,0.0891
+chicago,2019,p5,train-only,official,7.7408,21.71,0.0966
+chicago,2019,p5,train-only,train-only,6.7792,22.06,0.0985
+chicago,100,base,official,official,9.2163,21.65,0.0849
+chicago,100,base,official,train-only,8.3706,21.94,0.0851
+chicago,100,p5,official,official,7.5159,21.35,0.0806
+chicago,100,p5,official,train-only,6.5163,21.20,0.0797
+chicago,100,base,train-only,official,9.4279,22.12,0.0922
+chicago,100,base,train-only,train-only,8.6023,22.93,0.0937
+chicago,100,p5,train-only,official,7.4777,21.17,0.0818
+chicago,100,p5,train-only,train-only,6.4928,21.51,0.0820
+chicago,500,base,official,official,9.7009,21.88,0.0923
+chicago,500,base,official,train-only,8.8685,22.50,0.0943
+chicago,500,p5,official,official,7.5998,21.59,0.0855
+chicago,500,p5,official,train-only,6.5859,22.19,0.0870
+chicago,500,base,train-only,official,9.2837,21.65,0.0843
+chicago,500,base,train-only,train-only,8.4157,22.13,0.0850
+chicago,500,p5,train-only,official,7.5703,20.99,0.0757
+chicago,500,p5,train-only,train-only,6.5404,21.20,0.0758
+
+city,variant,trained with,evaluated with,RMSE,Recall%,MAP
+nyc,base,official,official,7.0837±0.0104,34.03±0.06,0.1879±0.0023
+nyc,base,official,train-only,7.1353±0.0098,34.04±0.08,0.1892±0.0029
+nyc,p5,official,official,6.3589±0.0195,32.15±0.30,0.1772±0.0035
+nyc,p5,official,train-only,6.4175±0.0193,32.19±0.24,0.1785±0.0034
+nyc,base,train-only,official,7.0891±0.0403,33.86±0.10,0.1875±0.0018
+nyc,base,train-only,train-only,7.1582±0.0421,34.10±0.10,0.1894±0.0022
+nyc,p5,train-only,official,6.3669±0.0144,32.06±0.32,0.1767±0.0031
+nyc,p5,train-only,train-only,6.4318±0.0151,32.17±0.23,0.1787±0.0031
+chicago,base,official,official,9.4048±0.2120,21.80±0.11,0.0895±0.0033
+chicago,base,official,train-only,8.5702±0.2149,22.25±0.23,0.0911±0.0043
+chicago,p5,official,official,7.5120±0.0733,21.41±0.13,0.0816±0.0029
+chicago,p5,official,train-only,6.5027±0.0740,21.59±0.43,0.0815±0.0040
+chicago,base,train-only,official,9.3874±0.0739,21.77±0.26,0.0884±0.0032
+chicago,base,train-only,train-only,8.5585±0.1035,22.33±0.43,0.0893±0.0035
+chicago,p5,train-only,official,7.5963±0.1090,21.29±0.30,0.0847±0.0088
+chicago,p5,train-only,train-only,6.6041±0.1253,21.59±0.36,0.0854±0.0096
+
+city,protocol,rel. dRMSE (mean),per-seed rel. dRMSE,dRecall%,dMAP
+nyc,official (paper protocol),-10.23%,"-10.43%, -10.05%, -10.21%",-1.89,-0.0108
+nyc,train-only (diagnostic),-10.15%,"-9.95%, -10.68%, -9.80%",-1.92,-0.0107
+nyc,change vs official,+0.09 pp,,-0.04,+0.0000
+chicago,official (paper protocol),-20.10%,"-20.19%, -18.45%, -21.66%",-0.40,-0.0080
+chicago,train-only (diagnostic),-22.83%,"-21.70%, -24.52%, -22.28%",-0.74,-0.0038
+chicago,change vs official,-2.74 pp,,-0.34,+0.0041
